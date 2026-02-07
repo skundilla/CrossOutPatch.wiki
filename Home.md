@@ -13,7 +13,7 @@ Unlike Duel-Links, Edison, GOAT and Genesys: This isn’t another vapid attempt 
 
 ## 0.1.1 “Foul-Language” Rules
 * Card-Effects may **not **define eligibility by name fragments, labels, or text-matching rules. Thus, Cards which contain effect-text which defines or select cards by name fragments, archetype labels, or text-matching rules are banned via Foul Language.  
-* Also: Cards containing the following strings in their Effect-Text are Illegal.
+* Also: Cards containing the following strings in their Effect-Text are Illegal:  
 ** “…a “[Words]” [-Xyz-/-Synchro-/-Link-/-Fusion-/-Monster-/-Ritual-/-Spell-/-Trap-](s)…”  
 ** “…A card that mentions “[Words]”…”  
 ** “…[Words]” or a card(s) that mentions it….”  
@@ -32,12 +32,12 @@ A card effect _may _reference one or more exact card names. If multiple printed 
 # 0.2.0 Summoning Rule-Changes
 * Each player may perform one of the following Actions per Turn, unless told to by a card effect.  
 ** Normal Summon/Set.  
-o	Tribute Summon/Set.  
-o	A Synchro Summon/Set.  (You can Set them now; IDK why though.)
-o	An Xyz Summon.  
-o	A Link Summon.  
-o	A Pendulum Summon (See 0.2.2 For Changes) 
-o	A Fusion Summon (See Next).  
+** Tribute Summon/Set.  
+** A Synchro Summon/Set.  (You can Set them now; IDK why though.)
+** An Xyz Summon.  
+** A Link Summon.  
+** A Pendulum Summon (See 0.2.2 For Changes) 
+** A Fusion Summon (See Next).  
 
 ## 0.2.1 Fusion Changes
 * A Fusion Summon may be performed by a Player in place of another once per turn method by sending the materials listed on a Fusion Monster to the GY.
