@@ -15,13 +15,13 @@ Unlike Duel-Links, Edison, GOAT and Genesys: This isn’t another vapid attempt 
 •	Card-Effects may **not **define eligibility by name fragments, labels, or text-matching rules. Thus, Cards which contain effect-text which defines or select cards by name fragments, archetype labels, or text-matching rules are banned via Foul Language.
 •	Also: Cards containing the following strings in their Effect-Text are Illegal.
 o	“…a “[Words]” [Xyz/Synchro/Link/Fusion/Monster/Spell/Trap](s)…”
-o	“…A card that mentions “[Words]”…”
-o	“…[Words]” or a card(s) that mentions it….”
-o	“…a “[Words]” Card”
-o	“…Look at your opponent’s Hand”
-o	“…This is always treated as a “[Words]” card.”
-o	“…The Match…”
-o	…”[Words] in it’s name…”[Words]” Card.”
+o	“…A card that mentions “[Words]”…”  
+o	“…[Words]” or a card(s) that mentions it….”  
+o	“…a “[Words]” Card”  
+o	“…Look at your opponent’s Hand”  
+o	“…This is always treated as a “[Words]” card.”  
+o	“…The Match…”  
+o	…”[Words] in it’s name…”[Words]” Card.”  
 
 ### 0.1.1a “Dead-Name Clause”
 A card effect _may _reference one or more exact card names. If multiple printed cards share that name by official designation, they are treated as the same name.
