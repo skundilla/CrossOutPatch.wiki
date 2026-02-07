@@ -14,7 +14,7 @@ Unlike Duel-Links, Edison, GOAT and Genesys: This isn’t another vapid attempt 
 ## 0.1.1 “Foul-Language” Rules
 * Card-Effects may **not **define eligibility by name fragments, labels, or text-matching rules. Thus, Cards which contain effect-text which defines or select cards by name fragments, archetype labels, or text-matching rules are banned via Foul Language.  
 * Also: Cards containing the following strings in their Effect-Text are Illegal:  
-** “…a “[Words]” [-Xyz-/-Synchro-/-Link-/-Fusion-/-Monster-/-Ritual-/-Spell-/-Trap-](s)…”  
+ * “…a “[Words]” [-Xyz-/-Synchro-/-Link-/-Fusion-/-Monster-/-Ritual-/-Spell-/-Trap-](s)…”  
 ** “…A card that mentions “[Words]”…”  
 ** “…[Words]” or a card(s) that mentions it….”  
 ** “…a “[Words]” Card”  
